@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的旅行足迹地图</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 - 优化锚点链接 -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span>旅行足迹</span>
+                </div>
+                
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-links" id="navLinks">
+                    <!-- 锚点链接说明：
+                    #home - 首页（封面区）
+                    #visited - 已打卡区域
+                    #to-visit - 待解锁区域
+                    #tips - 旅行Tips区域
+                    #about - 关于我区域
+                    -->
+                    <li><a href="#home" class="active">首页</a></li>
+                    <li><a href="#visited">已打卡</a></li>
+                    <li><a href="#to-visit">待解锁</a></li>
+                    <li><a href="#tips">旅行 Tips</a></li>
+                    <li><a href="#about">关于我</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- 封面区 - 锚点ID：home -->
+    <section class="cover-section" id="home">
+        <div class="container">
+            <div class="map-icon">
+                <i class="fas fa-globe-asia"></i>
+            </div>
+            <h1 class="cover-title">探索世界，记录足迹</h1>
+            <p class="cover-subtitle">这里记录着我到过的每一个地方，以及未来想要探索的目的地。旅行不只是到达，更是感受不同文化的魅力，发现未知的自己。</p>
+        </div>
+    </section>
+    
+    <!-- 核心内容区 -->
+    <div class="content-section">
+        <div class="container">
+            <!-- 已打卡区域 - 锚点ID：visited -->
+            <span class="section-anchor" id="visited"></span>
+            <h2 class="section-title">已打卡目的地</h2>
+            
+            <div class="gallery">
+                <!-- 已打卡地点示例 -->
+                <div class="photo-card">
+                    <div class="status-badge visited">已打卡</div>
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/已打卡-西安.jpg" alt="西安旅行" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">西安 · 古都韵味</h3>
+                        <p class="photo-date">2023年5月 · 陕西</p>
+                        <p class="photo-desc">漫步古城墙，感受十三朝古都的历史厚重。兵马俑的震撼，回民街的美食，每一处都让人流连忘返。</p>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="status-badge visited">已打卡</div>
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/已打卡-厦门.jpg" alt="厦门旅行" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">厦门 · 海滨风情</h3>
+                        <p class="photo-date">2023年8月 · 福建</p>
+                        <p class="photo-desc">鼓浪屿的钢琴声，环岛路的骑行，厦门大学的芙蓉隧道。海滨城市的浪漫与悠闲尽在此处。</p>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="status-badge visited">已打卡</div>
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/已打卡-成都.jpg" alt="成都旅行" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">成都 · 天府之国</h3>
+                        <p class="photo-date">2022年10月 · 四川</p>
+                        <p class="photo-desc">熊猫基地的萌宝，宽窄巷子的悠闲，火锅串串的美味。成都，一座来了就不想离开的城市。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 待解锁区域 - 锚点ID：to-visit -->
+            <span class="section-anchor" id="to-visit"></span>
+            <h2 class="section-title">待解锁目的地</h2>
+            
+            <div class="gallery">
+                <!-- 待解锁地点示例 -->
+                <div class="photo-card">
+                    <div class="status-badge to-visit">待解锁</div>
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/待解锁-西藏.jpg" alt="西藏计划" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">西藏 · 雪域天堂</h3>
+                        <p class="photo-date">计划2024年 · 西藏</p>
+                        <p class="photo-desc">梦想中的神圣之地，布达拉宫的壮丽，纳木错的纯净，期待一场净化心灵的朝圣之旅。</p>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="status-badge to-visit">待解锁</div>
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/待解锁-日本.jpg" alt="日本计划" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">日本 · 樱花物语</h3>
+                        <p class="photo-date">计划2025年 · 日本</p>
+                        <p class="photo-desc">期待春日樱花季，京都的古韵，东京的繁华，北海道的雪景，体验独特的和风文化。</p>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="status-badge to-visit">待解锁</div>
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/待解锁-新西兰.jpg" alt="新西兰计划" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">新西兰 · 自然奇观</h3>
+                        <p class="photo-date">未来计划 · 新西兰</p>
+                        <p class="photo-desc">向往的中土世界，壮丽的自然风光，极限运动的挑战。期待探索这片纯净的奇幻土地。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 旅行Tips区域 - 锚点ID：tips -->
+            <span class="section-anchor" id="tips"></span>
+            <h2 class="section-title">旅行 Tips</h2>
+            
+            <div class="gallery">
+                <div class="photo-card">
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/旅行贴士-打包技巧.jpg" alt="打包技巧" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">轻装出行打包技巧</h3>
+                        <p class="photo-date">实用技巧</p>
+                        <p class="photo-desc">1. 使用收纳袋分类物品<br>2. 选择多用途衣物<br>3. 电子设备集中存放<br>4. 重要证件单独放置</p>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="photo-img-container">
+                        <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                        <img src="./图片素材/旅行贴士-预算管理.jpg" alt="预算管理" class="photo-img">
+                    </div>
+                    <div class="photo-info">
+                        <h3 class="photo-title">旅行预算管理</h3>
+                        <p class="photo-date">财务管理</p>
+                        <p class="photo-desc">1. 提前规划交通住宿费用<br>2. 每日餐饮预算<br>3. 预留应急资金<br>4. 使用旅行记账APP</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 关于我区域 - 锚点ID：about -->
+            <span class="section-anchor" id="about"></span>
+            <h2 class="section-title">关于我</h2>
+            
+            <div class="photo-card" style="max-width: 800px; margin: 0 auto;">
+                <div class="photo-img-container">
+                    <!-- 图片路径占位符 - 替换为实际图片路径 -->
+                    <img src="./图片素材/关于我-旅行者.jpg" alt="关于我" class="photo-img">
+                </div>
+                <div class="photo-info">
+                    <h3 class="photo-title">热爱旅行的探索者</h3>
+                    <p class="photo-desc">我是一个热爱记录生活、探索世界的旅行者。从2018年开始，我养成了记录每次旅行的习惯，用照片和文字珍藏每一段旅程。</p>
+                    <p class="photo-desc" style="margin-top: 15px;">目前已经走过了15个城市，未来计划探索更多国内外目的地。希望通过这个足迹地图，与更多旅行爱好者分享经验，互相启发。</p>
+                    <div style="margin-top: 20px; padding-top: 15px; border-top: 1px solid #eee;">
+                        <p><strong>旅行格言：</strong> "不是到达目的地，而是享受每一次出发和沿途的风景。"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 底部备注 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-map-marked-alt"></i> 旅行足迹地图
+                </div>
+                
+                <ul class="footer-links">
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#visited">已打卡</a></li>
+                    <li><a href="#to-visit">待解锁</a></li>
+                    <li><a href="#tips">旅行 Tips</a></li>
+                    <li><a href="#about">关于我</a></li>
+                </ul>
+                
+                <div class="copyright">
+                    <p>学校：----河北软件职业技术学院----  班级：大数据技术2025-01班    姓名：刘思漫  学号：25320114   </p>
+                    <p style="margin-top: 10px; font-size: 0.8rem;">
+                        设计说明：使用浅蓝色(#E6F3FF)和浅橙色(#FFF2E6)作为主色调，符合旅行清新风格<br>
+                        优化内容：①导航栏锚点链接已修复 ②图片添加max-width:100%确保自适应不模糊
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
